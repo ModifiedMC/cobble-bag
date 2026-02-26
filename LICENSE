@@ -1,0 +1,52 @@
+▄▄▄      ▄▄▄   ▄▄▄▄▄   ▄▄▄▄▄▄   ▄▄▄▄▄  ▄▄▄▄▄▄▄ ▄▄▄▄▄  ▄▄▄▄▄▄▄ ▄▄▄▄▄▄     ▄▄▄      ▄▄▄  ▄▄▄▄▄▄▄ 
+████▄  ▄████ ▄███████▄ ███▀▀██▄  ███  ███▀▀▀▀▀  ███  ███▀▀▀▀▀ ███▀▀██▄   ████▄  ▄████ ███▀▀▀▀▀ 
+███▀████▀███ ███   ███ ███  ███  ███  ███▄▄     ███  ███▄▄    ███  ███   ███▀████▀███ ███      
+███  ▀▀  ███ ███▄▄▄███ ███  ███  ███  ███▀▀     ███  ███      ███  ███   ███  ▀▀  ███ ███      
+███      ███  ▀█████▀  ██████▀  ▄███▄ ███      ▄███▄ ▀███████ ██████▀    ███      ███ ▀███████ 
+
+    < Catalyst Suite - Mods made for the various ModifiedMC Projects >
+    Copyright (C) 2026 jczlab (jakerzzz)
+
+/=================================================================================\
+|                  MODIFIED MC - HYBRID LICENSING MODEL                           |
+\=================================================================================/
+
+This project uses a dual-license structure to protect artistic assets while 
+encouraging open-source code collaboration.
+
+1. SOURCE CODE (Logic)
+   All Java/Kotlin source code and build scripts are licensed under the 
+   GNU General Public License v3 (GPLv3).
+   Refer to: LICENSE-GPL.txt
+
+2. ASSETS & BRANDING (Assets)
+   All textures (.png), models (.json), sounds (.ogg), and branding 
+   (Names/Logos) are Proprietary and "All Rights Reserved."
+   Refer to: LICENSE-ARR.txt
+
+3. CONTRIBUTIONS
+   By submitting a Pull Request, you agree to license your code contributions 
+   under the GPLv3.
+
+/=================================================================================\
+|                  MINECRAFT EULA & DISCLAIMER                                    |
+\=================================================================================/
+
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR 
+MICROSOFT.
+
+This software is a "Mod" for Minecraft. By using this software, you acknowledge:
+* This software is not provided by Mojang AB or Microsoft.
+* You must possess a valid, legal copy of Minecraft to use this mod.
+* Use of this software is at your own risk. The authors are not responsible 
+  for any data loss or damage resulting from its use.
+* This mod complies with the Minecraft EULA (End User License Agreement) at 
+  the time of release.
+
+       ┌────────────────────────────────────────────────────────────┐
+       │  C O N T A C T                                             │
+       ├────────────────────────────────────────────────────────────┤
+       │  Website          https://modifiedmc.com                   │
+       │  Discord          https://dc.modifiedmc.com                │
+       │  Email            jake@modifiedmc.com                      │
+       └────────────────────────────────────────────────────────────┘

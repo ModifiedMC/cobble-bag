@@ -1,0 +1,118 @@
+▄▄▄      ▄▄▄   ▄▄▄▄▄   ▄▄▄▄▄▄   ▄▄▄▄▄  ▄▄▄▄▄▄▄ ▄▄▄▄▄  ▄▄▄▄▄▄▄ ▄▄▄▄▄▄     ▄▄▄      ▄▄▄  ▄▄▄▄▄▄▄ 
+████▄  ▄████ ▄███████▄ ███▀▀██▄  ███  ███▀▀▀▀▀  ███  ███▀▀▀▀▀ ███▀▀██▄   ████▄  ▄████ ███▀▀▀▀▀ 
+███▀████▀███ ███   ███ ███  ███  ███  ███▄▄     ███  ███▄▄    ███  ███   ███▀████▀███ ███      
+███  ▀▀  ███ ███▄▄▄███ ███  ███  ███  ███▀▀     ███  ███      ███  ███   ███  ▀▀  ███ ███      
+███      ███  ▀█████▀  ██████▀  ▄███▄ ███      ▄███▄ ▀███████ ██████▀    ███      ███ ▀███████ 
+
+                      Copyright (C) 2026 jczlab (jakerzzz)
+
+/=================================================================================\
+|             Modified MC – Assets License (All Rights Reserved)                  |
+\=================================================================================/
+
+Version 1.0 – 2021-2026
+Author: Modified MC (jakerzzz)
+
+1. Scope
+
+This license applies ONLY to the non-code assets in this project, including but not limited to:
+
+- Textures, sprites, models, animations, shaders
+- Sounds, music, voice lines
+- Logos, icons, branding, and graphical UI elements
+- In-game art, fonts (where not separately licensed), and promotional images
+- Any other creative content not covered by the project’s source code license
+
+The project’s source code is licensed separately (e.g. GNU GPL v3 / GPL-3.0-or-later). 
+This assets license does NOT change or limit the source code license.
+
+2. Ownership
+
+All assets are the intellectual property of Modified MC (jakerzzz) unless otherwise noted.
+All rights not expressly granted in this document are reserved.
+
+3. Permitted Use
+
+You are allowed to:
+
+3.1. Use the assets as part of this mod
+     - You may download, install, and use the mod (including its assets) on your own
+       clients and servers.
+
+3.2. Use in unmodified mod distributions
+     - You may distribute the original, unmodified mod JAR (including its assets)
+       on mod hosting platforms, modpack platforms, and your own website,
+       subject to this license and any platform terms.
+
+3.3. Use in modpacks
+     - You may include the unmodified mod JAR (including its assets) in public or
+       private modpacks, PROVIDED THAT:
+       - The mod is included as-is (no repackaging of assets),
+       - You give clear attribution: “Modified MC (jakerzzz)” and a link to the
+         official project page or repository where reasonable (e.g. modpack page),
+       - You do not charge for the assets themselves (but you may monetize the
+         modpack or server, subject to Mojang/Microsoft terms).
+
+4. Prohibited Use
+
+You may NOT:
+
+4.1. Reuse assets in other projects
+     - You may not extract, copy, or reuse any assets from this project in:
+       - Other Minecraft mods or plugins,
+       - Resource packs, data packs, or maps,
+       - Other games or software,
+       - Any commercial or non-commercial product,
+       unless you have PRIOR WRITTEN PERMISSION from Modified MC.
+
+4.2. Create derivative assets
+     - You may not create modified, recolored, edited, AI-processed, or otherwise
+       derivative versions of these assets for use or distribution in other projects
+       without prior written permission.
+
+4.3. Rebrand or misrepresent
+     - You may not:
+       - Rebrand these assets as your own,
+       - Remove or obscure logos, watermarks, or branding,
+       - Use these assets in a way that suggests your project is officially
+         associated with or endorsed by Modified MC without explicit permission.
+
+4.4. Sell or license the assets
+     - You may not sell, sublicense, or otherwise commercially exploit the assets
+       as a standalone product or asset pack.
+
+5. Relationship to Source Code License
+
+- The source code of this project may be licensed under an open-source license
+  (e.g. GNU GPL v3 / GPL-3.0-or-later).
+- This assets license is **separate** and applies ONLY to the non-code assets listed
+  in Section 1.
+- Using or modifying the source code under its license does NOT grant you any
+  permission to reuse or modify the assets beyond what is stated here.
+
+6. Requests for Permission / Commercial Use
+
+If you want to:
+
+- Use assets in another mod, game, or product,
+- Create derivative or extended asset sets,
+- Use logos or branding for marketing or commercial purposes,
+
+       ┌────────────────────────────────────────────────────────────┐
+       │  C O N T A C T                                             │
+       ├────────────────────────────────────────────────────────────┤
+       │  Website          https://modifiedmc.com                   │
+       │  Discord          https://dc.modifiedmc.com                │
+       │  Email            jake@modifiedmc.com                      │
+       └────────────────────────────────────────────────────────────┘
+
+Outline your intended use; permissions may be granted on a case-by-case basis.
+
+7. Enforcement
+
+Failure to comply with this license may result in a request to remove your
+distribution or use of the assets, DMCA or similar takedown actions, and/or
+other remedies allowed by law.
+
+By downloading, installing, or distributing this project’s assets, you agree
+to the terms of this Assets License.
